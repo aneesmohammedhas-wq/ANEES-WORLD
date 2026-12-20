@@ -1,0 +1,11 @@
+eduflow/
+│
+├── index.html
+├── package.json
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+└── src/
+    ├── main.js
+    └── styles.css
